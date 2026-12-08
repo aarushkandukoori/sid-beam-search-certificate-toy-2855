@@ -1,0 +1,14 @@
+{
+  "K": 10,
+  "n_requests": 200,
+  "false_certificates": 0,
+  "recall_W10_T1": 0.9895,
+  "recall_W10_T8": 0.5035,
+  "recall_W40_T1": 1.0,
+  "recall_W40_T8": 0.7795,
+  "cert_W10_T1": 0.815,
+  "exact_W10_T8": 0.005,
+  "cert_W10_T8": 0.0,
+  "exact_W40_T8": 0.12,
+  "cert_W40_T8": 0.005
+}
